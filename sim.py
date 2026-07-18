@@ -53,7 +53,7 @@ def simulation(numberOfParticles: int,
                     if particles_in_cell[i].collides_with(particles_in_cell[j]):
                         particles_in_cell[i].velocity, particles_in_cell[j].velocity = particles_in_cell[i].handle_collision(particles_in_cell[j])
 
-            if cell[1] == L // cell_y:
+            if cell[1] == L // cell_y - 1:
                 neighbors = [(cell[0]+1, cell[1]), (cell[0]+1, cell[1]-1), (cell[0], cell[1]-1)]
                 for p in particles_in_cell:
                     for neighbor in neighbors:
@@ -72,7 +72,7 @@ def simulation(numberOfParticles: int,
                         else:
                             for q in grid.get(neighbor):
                                 if p.collides_with(q):
-                                    p.veloctiy, q.velocity = p.handle_collision(q)
+                                    p.velocity, q.velocity = p.handle_collision(q)
 
         for particle in particles:
             particle.update(particle.velocity, dt)                
