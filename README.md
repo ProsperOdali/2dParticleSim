@@ -54,6 +54,7 @@ The simulation assumes
 - constant particle density
 
 The simulation domain is chosen automatically using
+
 $$
 L=\sqrt{\frac{N\pi}{\phi}},
 $$
