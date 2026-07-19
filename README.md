@@ -56,7 +56,7 @@ The simulation assumes
 The simulation domain is chosen automatically using
 
 $$
-L=\sqrt{\frac{N\pi}{\phi}},
+L=   \left \lfloor \sqrt{\frac{N\pi}{\phi}} \right \rfloor,
 $$
 
 where
@@ -94,6 +94,7 @@ The current implementation has been tested using systems containing between **10
 | 1,000 | 17.193 |
 | 5,000 | 90.182 |
 | 10,000 | 197.227 |
+| 100,000 | 1587.430 |
 
 These measurements suggest that runtime grows somewhat faster than perfectly linear, but substantially better than the quadratic growth expected from naïve all-pairs collision detection.
 
